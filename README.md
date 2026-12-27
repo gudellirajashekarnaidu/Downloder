@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Downloder (version A)
 
 Paste a link and get two outputs side by side, video and audio. Choose the format for each,
@@ -86,3 +87,7 @@ frontend/src/
 
 Version B adds accounts (JWT), MongoDB for history, and an admin dashboard.
 Version C swaps the in-memory job list in `service.py` for Redis + Celery and adds the React Native app.
+=======
+# Downloder
+A web-based video and audio downloder built with Python FastAPI and yt-dlp, featuring a simple interface for downloading supported online media.
+>>>>>>> 9e64d18eedc61a0868e71cf0a33b7cede166b841
