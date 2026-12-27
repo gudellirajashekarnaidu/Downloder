@@ -1,0 +1,6 @@
+fastapi>=0.115
+uvicorn[standard]>=0.30
+httpx>=0.27
+# Platform extractors change often. Keep yt-dlp current: pip install -U "yt-dlp[default]"
+# The [default] extra includes yt-dlp-ejs, which YouTube support needs.
+yt-dlp[default]
